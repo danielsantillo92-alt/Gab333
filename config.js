@@ -98,7 +98,7 @@ global.resolveLidToJid = function resolveLidToJid(jid, conn = global.conn, parti
 
 	
 global.gab = ['393882471151',]
-global.owner = [
+global.owner = [639455149130
   ['393294241699', 'Lucifero', true],
   ['393892430108', 'Gab', true],
   ['66621409462', 'Matte', true],
